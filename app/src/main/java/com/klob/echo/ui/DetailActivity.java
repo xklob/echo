@@ -57,5 +57,11 @@ public final class DetailActivity extends AppCompatActivity {
       f.setArguments(args);
       getSupportFragmentManager().beginTransaction().replace(R.id.content, f).commit();
     }
+    RainbowMode.attach(this);
+  }
+
+  @Override
+  public boolean dispatchKeyEvent(android.view.KeyEvent event) {
+    return RainbowMode.onKeyEvent(this, event) || super.dispatchKeyEvent(event);
   }
 }

@@ -121,8 +121,8 @@ final class RecordingMap extends LinearLayout {
     TextView attribution = Ui.text(this, R.string.map_attribution, 12, true);
     attribution.setText(
         android.text.Html.fromHtml(
-            "© <a href=\"https://openfreemap.org\">OpenFreeMap</a> · <a"
-                + " href=\"https://openmaptiles.org\">OpenMapTiles</a> · <a"
+            "© <a href=\"https://openfreemap.org\">OpenFreeMap</a> // <a"
+                + " href=\"https://openmaptiles.org\">OpenMapTiles</a> // <a"
                 + " href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap"
                 + " contributors</a>",
             android.text.Html.FROM_HTML_MODE_LEGACY));

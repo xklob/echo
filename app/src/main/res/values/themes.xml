@@ -44,6 +44,9 @@
         <item name="colorOutline">@color/echo_outline</item>
         <item name="colorOutlineVariant">@color/echo_outline_variant</item>
         <item name="colorError">@color/echo_error</item>
+        <item name="colorOnError">@color/echo_on_primary</item>
+        <item name="colorErrorContainer">@color/echo_error_container</item>
+        <item name="colorOnErrorContainer">@color/echo_on_surface</item>
         <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
         <item name="android:windowLightNavigationBar">?attr/isLightTheme</item>
         <item name="android:windowActionModeOverlay">true</item>

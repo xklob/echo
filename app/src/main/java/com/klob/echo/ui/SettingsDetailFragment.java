@@ -181,13 +181,15 @@ public final class SettingsDetailFragment extends ServiceFragment {
         break;
       case "about":
         Ui.text(body, R.string.app_name, 32, false);
-        Ui.text(
-            body,
-            getString(R.string.version_value, BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE),
-            16,
-            true);
+        RainbowMode.bindVersionTaps(
+            Ui.text(
+                body,
+                getString(
+                    R.string.version_value, BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE),
+                16,
+                true));
         Ui.text(body, R.string.about_text, 16, true);
-        Ui.row(body, R.string.licenses, "GPL-3.0 · echo and contributors", this::licenses);
+        Ui.row(body, R.string.licenses, "GPL-3.0 // echo and contributors", this::licenses);
         Ui.row(
             body,
             R.string.diagnostics,

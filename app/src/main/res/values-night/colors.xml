@@ -10,5 +10,6 @@
     <color name="echo_on_surface_variant">#A5A5A0</color>
     <color name="echo_outline">#858580</color>
     <color name="echo_outline_variant">#363634</color>
-    <color name="echo_error">#FFB4AB</color>
+    <color name="echo_error">#FF6B6B</color>
+    <color name="echo_error_container">#2E1614</color>
 </resources>

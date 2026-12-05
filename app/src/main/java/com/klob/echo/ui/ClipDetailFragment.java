@@ -133,7 +133,7 @@ public final class ClipDetailFragment extends Fragment {
     Ui.text(
         audio,
         LibraryText.duration(recording.duration)
-            + " · "
+            + " // "
             + LibraryText.source(requireContext(), recording.source),
         20,
         false);

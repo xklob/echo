@@ -30,11 +30,11 @@ public final class LibraryModel extends AndroidViewModel {
           LibraryText.date(info.timestamp)
               + "\n"
               + LibraryText.duration(info.duration)
-              + " · "
+              + " // "
               + Ui.bytes(info.size)
-              + " · "
+              + " // "
               + info.format
-              + (info.source.isEmpty() ? "" : " · " + LibraryText.source(app, info.source));
+              + (info.source.isEmpty() ? "" : " // " + LibraryText.source(app, info.source));
       String speechLabel = "";
       try {
         org.json.JSONObject metadata =
@@ -47,7 +47,7 @@ public final class LibraryModel extends AndroidViewModel {
                       : R.string.no_speech_badge);
         if (metadata.optBoolean("transcribed"))
           speechLabel +=
-              (speechLabel.isEmpty() ? "" : " · ") + app.getString(R.string.transcript_badge);
+              (speechLabel.isEmpty() ? "" : " // ") + app.getString(R.string.transcript_badge);
       } catch (Exception ignored) {
       }
       String contextLabel = LibraryText.context(app, recording);
@@ -65,9 +65,9 @@ public final class LibraryModel extends AndroidViewModel {
       title = LibraryText.traceTitle(app, trace);
       detail =
           LibraryText.date(trace.time)
-              + " · "
+              + " // "
               + Ui.bytes(file.length())
-              + " · "
+              + " // "
               + RecordingRepository.extension(file);
       contextText = "";
       preview = trace.preview;

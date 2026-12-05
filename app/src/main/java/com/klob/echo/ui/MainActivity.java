@@ -87,6 +87,12 @@ public final class MainActivity extends AppCompatActivity {
                 }
               }
             });
+    RainbowMode.attach(this);
+  }
+
+  @Override
+  public boolean dispatchKeyEvent(android.view.KeyEvent event) {
+    return RainbowMode.onKeyEvent(this, event) || super.dispatchKeyEvent(event);
   }
 
   public void selectLibrary() {

@@ -83,7 +83,7 @@ public final class ClipAnalysisModel extends AndroidViewModel {
         busy = true;
         long processed = job.getProgress().getLong("processed_ms", 0);
         if (job.getState() == WorkInfo.State.RUNNING)
-          status = "Processing on this device · " + LibraryText.duration(processed) + " analyzed";
+          status = "Processing on this device // " + LibraryText.duration(processed) + " analyzed";
         else if (status.isEmpty()) status = "Waiting to process on this device";
       } else completed.append(job.getId()).append(job.getState());
     }
