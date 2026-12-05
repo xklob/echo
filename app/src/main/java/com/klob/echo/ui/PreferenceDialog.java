@@ -85,8 +85,8 @@ public final class PreferenceDialog extends DialogFragment {
     String key = a.getString("key"), type = a.getString("type");
     android.content.SharedPreferences p = AppSettings.prefs(requireContext());
     MaterialAlertDialogBuilder builder =
-        new MaterialAlertDialogBuilder(requireContext())
-            .setTitle(a.getInt("title"))
+        Ui.dialog(requireContext())
+            .setTitle(Ui.headingCase(requireContext(), a.getInt("title")))
             .setNegativeButton(R.string.cancel, null);
     if (type.equals("choice") || type.equals("theme")) {
       String[] labels =

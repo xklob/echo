@@ -32,7 +32,8 @@ public final class DetailActivity extends AppCompatActivity {
     setContentView(R.layout.activity_detail);
     Ui.insets(this);
     MaterialToolbar toolbar = findViewById(R.id.toolbar);
-    toolbar.setTitle(getIntent().getIntExtra("title", R.string.app_name));
+    Ui.fitTitle(toolbar);
+    toolbar.setTitle(Ui.title(this, getIntent().getIntExtra("title", R.string.app_name)));
     toolbar.setNavigationIcon(R.drawable.ic_back);
     toolbar.setNavigationIconTint(
         Ui.color(this, com.google.android.material.R.attr.colorOnSurface));

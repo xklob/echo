@@ -60,7 +60,8 @@ public final class LibraryFragment extends Fragment {
           new LinearLayout.LayoutParams(Ui.dp(requireContext(), 48), Ui.dp(requireContext(), 48)));
       more.setOnClickListener(
           v -> {
-            PopupMenu menu = new PopupMenu(requireContext(), more);
+            androidx.appcompat.widget.PopupMenu menu =
+                new androidx.appcompat.widget.PopupMenu(requireContext(), more);
             menu.getMenu().add(R.string.saved_extras);
             menu.setOnMenuItemClickListener(
                 a -> {

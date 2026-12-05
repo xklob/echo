@@ -124,7 +124,7 @@ public final class ToolDetailFragment extends ServiceFragment {
         enabled.setId(R.id.auto_transcribe);
         Ui.text(body, R.string.speech_offline_note, 14, true);
         detail = Ui.text(body, "", 14, true);
-        speechModel();
+        speechModel(true);
         break;
       case "tool_camera":
         Ui.text(body, R.string.camera_detail, 16, true);
@@ -191,7 +191,7 @@ public final class ToolDetailFragment extends ServiceFragment {
                             600,
                             false)
                         .show(getParentFragmentManager(), "camera_seconds"));
-        speechModel();
+        speechModel(false);
         Ui.button(
             body,
             R.string.grant_permission,
@@ -357,10 +357,10 @@ public final class ToolDetailFragment extends ServiceFragment {
     return (TextView) ((LinearLayout) row.getChildAt(0)).getChildAt(1);
   }
 
-  private void speechModel() {
+  private void speechModel(boolean primary) {
     Ui.heading(body, R.string.speech_model);
     Ui.text(body, R.string.model_help, 14, true);
-    modelDownload = Ui.button(body, R.string.model_download, true, jobs::model);
+    modelDownload = Ui.button(body, R.string.model_download, primary, jobs::model);
   }
 
   private boolean hasCamera() {

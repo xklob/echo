@@ -44,6 +44,7 @@ public final class MainActivity extends AppCompatActivity {
     setContentView(R.layout.activity_main);
     Ui.insets(this);
     MaterialToolbar toolbar = findViewById(R.id.toolbar);
+    Ui.fitTitle(toolbar);
     toolbar
         .getMenu()
         .add(0, R.id.theme_choice, 0, R.string.appearance)
@@ -63,7 +64,7 @@ public final class MainActivity extends AppCompatActivity {
     navigation.setBackgroundTintList(
         android.content.res.ColorStateList.valueOf(
             Ui.color(this, com.google.android.material.R.attr.colorSurface)));
-    navigation.setElevation(0);
+    Ui.styleNavigation(navigation);
     navigation.setOnItemSelectedListener(
         item -> {
           show(item.getItemId());
@@ -111,13 +112,13 @@ public final class MainActivity extends AppCompatActivity {
                   : id == R.id.nav_settings ? new SettingsFragment() : new RecordFragment();
       getSupportFragmentManager().beginTransaction().replace(R.id.content, next, tag).commit();
     }
-    ((MaterialToolbar) findViewById(R.id.toolbar))
-        .setTitle(
-            id == R.id.nav_library
-                ? R.string.nav_library
-                : id == R.id.nav_tools
-                    ? R.string.nav_tools
-                    : id == R.id.nav_settings ? R.string.nav_settings : R.string.app_name);
+    int screen =
+        id == R.id.nav_library
+            ? R.string.nav_library
+            : id == R.id.nav_tools
+                ? R.string.nav_tools
+                : id == R.id.nav_settings ? R.string.nav_settings : R.string.nav_record;
+    ((MaterialToolbar) findViewById(R.id.toolbar)).setTitle(Ui.title(this, screen));
   }
 
   @Override

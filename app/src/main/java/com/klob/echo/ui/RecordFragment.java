@@ -80,7 +80,8 @@ public final class RecordFragment extends ServiceFragment {
     start.setId(R.id.record_start_stop);
     Ui.text(recorder, R.string.record_intro, 14, true);
     LinearLayout clip = Ui.card(body);
-    Ui.text(clip, R.string.save_recent, 20, false);
+    TextView saveHeading = Ui.text(clip, R.string.save_recent, 20, false);
+    androidx.core.view.ViewCompat.setAccessibilityHeading(saveHeading, true);
     Ui.text(clip, R.string.save_help, 14, true);
     ChipGroup chips = durations = new ChipGroup(requireContext());
     chips.setSingleSelection(true);
@@ -91,7 +92,7 @@ public final class RecordFragment extends ServiceFragment {
       chip.setId(View.generateViewId());
       chip.setText(getString(R.string.minutes_short, seconds / 60));
       chip.setCheckable(true);
-      chip.setEnsureMinTouchTargetSize(true);
+      Ui.styleChip(chip);
       chips.addView(chip);
       chip.setOnClickListener(
           v -> {
@@ -102,7 +103,7 @@ public final class RecordFragment extends ServiceFragment {
     customDuration = new Chip(requireContext());
     customDuration.setId(R.id.record_custom_chip);
     customDuration.setCheckable(true);
-    customDuration.setEnsureMinTouchTargetSize(true);
+    Ui.styleChip(customDuration);
     chips.addView(customDuration);
     customDuration.setOnClickListener(
         v -> {
@@ -135,7 +136,7 @@ public final class RecordFragment extends ServiceFragment {
         Ui.button(
             clip,
             R.string.save_clip,
-            true,
+            false,
             () -> {
               if (service != null)
                 service.saveLookback(AppSettings.lookbackSeconds(requireContext()), "manual");
@@ -145,6 +146,7 @@ public final class RecordFragment extends ServiceFragment {
     progress = new LinearProgressIndicator(requireContext());
     progress.setId(R.id.clip_progress);
     progress.setMax(100);
+    progress.setTrackCornerRadius(0);
     clip.addView(progress, new LinearLayout.LayoutParams(-1, Ui.dp(requireContext(), 4)));
     progress.setVisibility(View.GONE);
     cancel =
@@ -273,12 +275,15 @@ public final class RecordFragment extends ServiceFragment {
     Ui.setText(
         source, getString(s.isPlaybackCapture() ? R.string.source_device : R.string.source_mic));
     Ui.setText(available, Ui.duration(s.availableSamples));
+    boolean active = s.isSessionActive();
     Ui.setText(
         start,
         getString(
-            s.isSessionActive()
+            active
                 ? R.string.record_stop
                 : s.isEnabled() ? R.string.record_resume : R.string.record_start));
+    Ui.setPrimary(start, !active);
+    Ui.setPrimary(save, active);
     int chosen = AppSettings.lookbackSeconds(requireContext());
     long samples = Math.min(chosen * 48000L, s.availableSamples);
     long end = s.endSample;

@@ -235,4 +235,36 @@ public class InterfaceDeviceTest {
       assertEquals(24, AppSettings.prefs(context).getInt("ram_mb", 0));
     }
   }
+
+  @Test
+  public void escapeAndBackTurnTheHiddenEffectOffAndBackThenLeavesTheScreen() throws Exception {
+    try (ActivityScenario<DetailActivity> activity =
+        ActivityScenario.launch(DetailActivity.intent(context, "about", R.string.about_title))) {
+      activity.onActivity(
+          a -> {
+            View root = a.findViewById(R.id.root);
+            android.graphics.drawable.Drawable plain = root.getBackground();
+            View version =
+                find(
+                    root,
+                    a.getString(
+                        R.string.version_value,
+                        BuildConfig.VERSION_NAME,
+                        BuildConfig.VERSION_CODE));
+            assertNotNull(version);
+            for (int i = 0; i < 7; i++) version.performClick();
+            assertNotSame(plain, root.getBackground());
+            assertTrue(
+                a.dispatchKeyEvent(new KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_ESCAPE)));
+            assertSame(plain, root.getBackground());
+            for (int i = 0; i < 7; i++) version.performClick();
+            assertNotSame(plain, root.getBackground());
+            a.getOnBackPressedDispatcher().onBackPressed();
+            assertSame(plain, root.getBackground());
+            assertFalse(a.isFinishing());
+            a.getOnBackPressedDispatcher().onBackPressed();
+          });
+      await(() -> activity.getState() == androidx.lifecycle.Lifecycle.State.DESTROYED);
+    }
+  }
 }

@@ -17,39 +17,279 @@
         <item name="textAppearanceLabelLarge">@style/TextAppearance.Echo.LabelLarge</item>
         <item name="textAppearanceLabelMedium">@style/TextAppearance.Echo.LabelMedium</item>
         <item name="textAppearanceLabelSmall">@style/TextAppearance.Echo.LabelSmall</item>
-        <item name="colorPrimary">@color/echo_primary</item>
-        <item name="colorOnPrimary">@color/echo_on_primary</item>
-        <item name="colorPrimaryContainer">@color/echo_primary_container</item>
-        <item name="colorOnPrimaryContainer">@color/echo_on_primary_container</item>
-        <item name="colorSecondary">@color/echo_primary</item>
-        <item name="colorOnSecondary">@color/echo_on_primary</item>
-        <item name="colorSecondaryContainer">@color/echo_primary_container</item>
-        <item name="colorOnSecondaryContainer">@color/echo_on_primary_container</item>
-        <item name="colorTertiary">@color/echo_primary</item>
-        <item name="android:colorBackground">@color/echo_background</item>
+
+        <!-- Color roles: every Material 3 role mapped to a Standard Design token -->
+        <item name="colorPrimary">@color/echo_accent</item>
+        <item name="colorOnPrimary">@color/echo_on_accent</item>
+        <item name="colorPrimaryContainer">@color/echo_accent_soft</item>
+        <item name="colorOnPrimaryContainer">@color/echo_text</item>
+        <item name="colorPrimaryInverse">@color/echo_accent_inverse</item>
+        <item name="colorPrimaryFixed">@color/echo_accent_soft</item>
+        <item name="colorPrimaryFixedDim">@color/echo_accent_soft</item>
+        <item name="colorOnPrimaryFixed">@color/echo_text</item>
+        <item name="colorOnPrimaryFixedVariant">@color/echo_text</item>
+        <item name="colorSecondary">@color/echo_accent</item>
+        <item name="colorOnSecondary">@color/echo_on_accent</item>
+        <item name="colorSecondaryContainer">@color/echo_accent_soft</item>
+        <item name="colorOnSecondaryContainer">@color/echo_text</item>
+        <item name="colorSecondaryFixed">@color/echo_accent_soft</item>
+        <item name="colorSecondaryFixedDim">@color/echo_accent_soft</item>
+        <item name="colorOnSecondaryFixed">@color/echo_text</item>
+        <item name="colorOnSecondaryFixedVariant">@color/echo_text</item>
+        <item name="colorTertiary">@color/echo_accent</item>
+        <item name="colorOnTertiary">@color/echo_on_accent</item>
+        <item name="colorTertiaryContainer">@color/echo_accent_soft</item>
+        <item name="colorOnTertiaryContainer">@color/echo_text</item>
+        <item name="colorTertiaryFixed">@color/echo_accent_soft</item>
+        <item name="colorTertiaryFixedDim">@color/echo_accent_soft</item>
+        <item name="colorOnTertiaryFixed">@color/echo_text</item>
+        <item name="colorOnTertiaryFixedVariant">@color/echo_text</item>
+        <item name="colorPrimaryDark">@color/echo_surface</item>
+        <item name="colorPrimaryVariant">@color/echo_accent</item>
+        <item name="colorSecondaryVariant">@color/echo_accent</item>
+        <item name="android:colorBackground">@color/echo_surface</item>
+        <item name="colorOnBackground">@color/echo_text</item>
+        <item name="android:windowBackground">@color/echo_surface</item>
         <item name="colorSurface">@color/echo_surface</item>
-        <item name="colorSurfaceDim">@color/echo_background</item>
-        <item name="colorSurfaceBright">@color/echo_surface_variant</item>
-        <item name="colorSurfaceContainerLowest">@color/echo_background</item>
+        <item name="colorSurfaceDim">@color/echo_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/echo_surface</item>
         <item name="colorSurfaceContainerLow">@color/echo_surface</item>
         <item name="colorSurfaceContainer">@color/echo_surface</item>
-        <item name="colorSurfaceContainerHigh">@color/echo_surface_variant</item>
-        <item name="colorSurfaceContainerHighest">@color/echo_surface_variant</item>
-        <item name="colorSurfaceVariant">@color/echo_surface_variant</item>
-        <item name="colorSurfaceInverse">@color/echo_surface_variant</item>
-        <item name="colorOnSurfaceInverse">@color/echo_on_surface</item>
-        <item name="colorPrimaryInverse">@color/echo_primary</item>
-        <item name="colorOnSurface">@color/echo_on_surface</item>
-        <item name="colorOnSurfaceVariant">@color/echo_on_surface_variant</item>
-        <item name="colorOutline">@color/echo_outline</item>
-        <item name="colorOutlineVariant">@color/echo_outline_variant</item>
+        <item name="colorSurfaceContainerHigh">@color/echo_hover</item>
+        <item name="colorSurfaceContainerHighest">@color/echo_hover</item>
+        <item name="colorSurfaceBright">@color/echo_hover</item>
+        <item name="colorSurfaceVariant">@color/echo_hover</item>
+        <item name="colorSurfaceInverse">@color/echo_text</item>
+        <item name="colorOnSurfaceInverse">@color/echo_surface</item>
+        <item name="colorOnSurface">@color/echo_text</item>
+        <item name="colorOnSurfaceVariant">@color/echo_muted</item>
+        <item name="colorOutline">@color/echo_edge</item>
+        <item name="colorOutlineVariant">@color/echo_line</item>
         <item name="colorError">@color/echo_error</item>
-        <item name="colorOnError">@color/echo_on_primary</item>
-        <item name="colorErrorContainer">@color/echo_error_container</item>
-        <item name="colorOnErrorContainer">@color/echo_on_surface</item>
+        <item name="colorOnError">@color/echo_on_accent</item>
+        <item name="colorErrorContainer">@color/echo_error_soft</item>
+        <item name="colorOnErrorContainer">@color/echo_text</item>
+        <item name="android:textColorAlertDialogListItem">@color/echo_text</item>
+
+        <!-- System bars: transparent so the root surface color fills behind both bars -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
         <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
         <item name="android:windowLightNavigationBar">?attr/isLightTheme</item>
         <item name="android:windowActionModeOverlay">true</item>
         <item name="android:forceDarkAllowed">false</item>
+        <!-- No tonal overlay: a raised surface keeps the plain surface color instead of a green tint -->
+        <item name="elevationOverlayEnabled">false</item>
+
+        <!-- Square shape tokens -->
+        <item name="shapeCornerSizeExtraSmall">0dp</item>
+        <item name="shapeCornerSizeSmall">0dp</item>
+        <item name="shapeCornerSizeMedium">0dp</item>
+        <item name="shapeCornerSizeLarge">0dp</item>
+        <item name="shapeCornerSizeLargeIncreased">0dp</item>
+        <item name="shapeCornerSizeExtraLarge">0dp</item>
+        <item name="shapeCornerSizeExtraLargeIncreased">0dp</item>
+        <item name="shapeCornerSizeExtraExtraLarge">0dp</item>
+        <item name="shapeAppearanceCornerExtraSmall">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerLargeIncreased">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerExtraLargeIncreased">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerExtraExtraLarge">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Material3.Corner.None</item>
+
+        <!-- Component styles -->
+        <item name="materialButtonStyle">@style/Widget.Echo.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.Echo.Button.Outlined</item>
+        <item name="borderlessButtonStyle">@style/Widget.Echo.Button.Text</item>
+        <item name="chipStyle">@style/Widget.Echo.Chip</item>
+        <item name="materialCardViewStyle">@style/Widget.Echo.CardView</item>
+        <item name="textInputStyle">@style/Widget.Echo.TextInputLayout</item>
+        <item name="textInputOutlinedStyle">@style/Widget.Echo.TextInputLayout</item>
+        <item name="bottomNavigationStyle">@style/Widget.Echo.BottomNavigationView</item>
+        <item name="navigationRailStyle">@style/Widget.Echo.NavigationRailView</item>
+        <item name="snackbarStyle">@style/Widget.Echo.Snackbar</item>
+        <item name="snackbarTextViewStyle">@style/Widget.Echo.Snackbar.TextView</item>
+        <item name="snackbarButtonStyle">@style/Widget.Echo.Snackbar.Button</item>
+        <item name="popupMenuBackground">@drawable/echo_popup_background</item>
+        <item name="popupMenuStyle">@style/Widget.Echo.PopupMenu</item>
+        <item name="android:popupMenuStyle">@style/Widget.Echo.PopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/Widget.Echo.PopupMenu.Overflow</item>
+        <item name="listPopupWindowStyle">@style/Widget.Echo.ListPopupWindow</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Echo.MaterialAlertDialog</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.Echo.MaterialAlertDialog</item>
+        <item name="materialTimePickerTheme">@style/ThemeOverlay.Echo.MaterialTimePicker</item>
+        <item name="linearProgressIndicatorStyle">@style/Widget.Echo.LinearProgressIndicator</item>
+    </style>
+
+    <style name="Widget.Echo.Button" parent="Widget.Material3.Button">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="cornerRadius">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="backgroundTint">@color/brand_green</item>
+        <item name="android:textColor">@color/on_brand_green</item>
+        <item name="iconTint">@color/on_brand_green</item>
+        <item name="strokeColor">@color/echo_accent</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Widget.Echo.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="cornerRadius">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/echo_text</item>
+        <item name="iconTint">@color/echo_text</item>
+        <item name="strokeColor">@color/echo_edge</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.Echo.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="cornerRadius">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.Echo.Button.Dialog.Positive" parent="Widget.Echo.Button">
+        <item name="android:minWidth">64dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="Widget.Echo.Button.Dialog.Negative" parent="Widget.Echo.Button.Outlined">
+        <item name="android:minWidth">64dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="Widget.Echo.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="chipCornerRadius">0dp</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="ensureMinTouchTargetSize">true</item>
+        <item name="chipMinTouchTargetSize">48dp</item>
+    </style>
+
+    <style name="Widget.Echo.CardView" parent="Widget.Material3.CardView.Outlined">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="cardCornerRadius">0dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/echo_line</item>
+        <item name="cardBackgroundColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Widget.Echo.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="boxCornerRadiusTopStart">0dp</item>
+        <item name="boxCornerRadiusTopEnd">0dp</item>
+        <item name="boxCornerRadiusBottomStart">0dp</item>
+        <item name="boxCornerRadiusBottomEnd">0dp</item>
+    </style>
+
+    <style name="Widget.Echo.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemActiveIndicatorStyle">@style/Widget.Echo.BottomNavigationView.ActiveIndicator</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.Echo.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="android:color">@color/echo_accent_soft</item>
+    </style>
+
+    <style name="Widget.Echo.NavigationRailView" parent="Widget.Material3.NavigationRailView">
+        <item name="itemActiveIndicatorStyle">@style/Widget.Echo.NavigationRailView.ActiveIndicator</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.Echo.NavigationRailView.ActiveIndicator" parent="Widget.Material3.NavigationRailView.ActiveIndicator">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="android:color">@color/echo_accent_soft</item>
+    </style>
+
+    <style name="Widget.Echo.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="elevation">0dp</item>
+        <item name="backgroundTint">@color/echo_text</item>
+    </style>
+
+    <style name="Widget.Echo.Snackbar.TextView" parent="Widget.Material3.Snackbar.TextView">
+        <item name="android:textColor">@color/echo_surface</item>
+    </style>
+
+    <style name="Widget.Echo.Snackbar.Button" parent="Widget.Material3.Button.TextButton.Snackbar">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="cornerRadius">0dp</item>
+        <!-- A text action has no outline. Without this the outline of the default button style shows. -->
+        <item name="strokeWidth">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/echo_accent_inverse</item>
+    </style>
+
+    <style name="Widget.Echo.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/echo_popup_background</item>
+        <item name="android:popupElevation">0dp</item>
+    </style>
+
+    <style name="Widget.Echo.PopupMenu.Overflow" parent="Widget.Material3.PopupMenu.Overflow">
+        <item name="android:popupBackground">@drawable/echo_popup_background</item>
+        <item name="android:popupElevation">0dp</item>
+    </style>
+
+    <style name="Widget.Echo.ListPopupWindow" parent="Widget.Material3.PopupMenu.ListPopupWindow">
+        <item name="android:popupBackground">@drawable/echo_popup_background</item>
+        <item name="android:popupElevation">0dp</item>
+    </style>
+
+    <style name="ThemeOverlay.Echo.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="alertDialogStyle">@style/MaterialAlertDialog.Echo</item>
+        <item name="android:windowElevation">0dp</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Echo.Button.Dialog.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Echo.Button.Dialog.Negative</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.Echo.Button.Dialog.Negative</item>
+    </style>
+
+    <style name="MaterialAlertDialog.Echo" parent="MaterialAlertDialog.Material3">
+        <item name="backgroundTint">@color/echo_surface</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.None</item>
+    </style>
+
+    <style name="ThemeOverlay.Echo.MaterialTimePicker" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="shapeAppearanceCornerExtraSmall">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.Material3.Corner.None</item>
+        <item name="borderlessButtonStyle">@style/Widget.Echo.Button.Text</item>
+        <item name="android:windowElevation">0dp</item>
+    </style>
+
+    <style name="Widget.Echo.LinearProgressIndicator" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="trackCornerRadius">0dp</item>
+        <item name="trackStopIndicatorSize">0dp</item>
+        <item name="indicatorTrackGapSize">0dp</item>
+        <item name="trackColor">@color/echo_line</item>
+        <item name="indicatorColor">@color/echo_accent</item>
     </style>
 </resources>

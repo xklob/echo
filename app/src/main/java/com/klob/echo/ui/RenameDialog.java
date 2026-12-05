@@ -8,7 +8,6 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.DialogFragment;
 import androidx.lifecycle.ViewModelProvider;
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.textfield.TextInputLayout;
 import com.klob.echo.R;
 import java.io.File;
@@ -41,7 +40,7 @@ public final class RenameDialog extends DialogFragment {
             InputType.TYPE_CLASS_TEXT);
     input.getEditText().setSingleLine(true);
     input.getEditText().setSelectAllOnFocus(true);
-    return new MaterialAlertDialogBuilder(requireContext())
+    return Ui.dialog(requireContext())
         .setTitle(R.string.rename)
         .setView(body)
         .setNegativeButton(R.string.cancel, null)

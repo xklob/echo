@@ -41,6 +41,26 @@ public final class SettingsDetailFragment extends ServiceFragment {
           });
 
   @Override
+  public void onCreate(Bundle state) {
+    super.onCreate(state);
+    // Style the time picker whenever it starts, also when Android restores it after a theme change
+    // or a rotation.
+    getChildFragmentManager()
+        .registerFragmentLifecycleCallbacks(
+            new androidx.fragment.app.FragmentManager.FragmentLifecycleCallbacks() {
+              @Override
+              public void onFragmentStarted(
+                  androidx.fragment.app.FragmentManager manager,
+                  androidx.fragment.app.Fragment fragment) {
+                if (fragment instanceof MaterialTimePicker) {
+                  Ui.styleTimePicker((MaterialTimePicker) fragment);
+                }
+              }
+            },
+            false);
+  }
+
+  @Override
   public View onCreateView(LayoutInflater i, ViewGroup c, Bundle state) {
     body = Ui.column(requireContext());
     View root = Ui.scroll(requireContext(), body);
@@ -288,7 +308,7 @@ public final class SettingsDetailFragment extends ServiceFragment {
           int mins = prefs().getInt(key, 0);
           MaterialTimePicker picker =
               new MaterialTimePicker.Builder()
-                  .setTitleText(title)
+                  .setTitleText(Ui.headingCase(requireContext(), title))
                   .setTimeFormat(
                       DateFormat.is24HourFormat(requireContext())
                           ? TimeFormat.CLOCK_24H

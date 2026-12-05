@@ -161,7 +161,9 @@ final class RainbowMode {
             @Override
             public void handleOnBackPressed() {
               konami.reset();
-              setEnabled(false);
+              // Name the class: a bare setEnabled(false) here is this callback's own method, which
+              // only switches the callback off and leaves the effect running.
+              RainbowMode.setEnabled(false);
             }
           };
       activity.getOnBackPressedDispatcher().addCallback(activity, backCallback);

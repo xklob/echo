@@ -6,7 +6,6 @@ import android.os.*;
 import android.widget.*;
 import androidx.annotation.NonNull;
 import androidx.fragment.app.*;
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.klob.echo.R;
 import java.io.File;
 import java.util.concurrent.*;
@@ -75,10 +74,10 @@ public final class ImageSheet extends DialogFragment {
                 }
               });
         });
-    return new MaterialAlertDialogBuilder(requireContext())
+    return Ui.dialog(requireContext())
         .setTitle(requireArguments().getString("title"))
         .setView(body)
-        .setPositiveButton(R.string.close, null)
+        .setNegativeButton(R.string.close, null)
         .create();
   }
 

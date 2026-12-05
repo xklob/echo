@@ -127,7 +127,8 @@ public final class ClipDetailFragment extends Fragment {
     release();
     shown = item;
     body.removeAllViews();
-    ((MaterialToolbar) requireActivity().findViewById(R.id.toolbar)).setTitle(item.title);
+    ((MaterialToolbar) requireActivity().findViewById(R.id.toolbar))
+        .setTitle(Ui.title(requireContext(), item.title, false));
     Ui.text(body, LibraryText.date(recording.timestamp), 16, true);
     LinearLayout audio = Ui.card(body);
     Ui.text(

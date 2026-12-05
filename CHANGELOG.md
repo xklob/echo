@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.4.2 // 2026-12-05
+
+- Follow klob Standard Design 2.0.0 throughout the app: neutral surfaces behind the system bars, square cards, buttons, chips, fields, dialogs, menus and snackbars, and the shared color roles in both themes.
+- Show one primary action per screen in Paradigm green with an uppercase label. Every other button, menu item and snackbar action is outlined or plain and reads in sentence case. On Record the primary action is Start recording while idle and Save clip while recording.
+- Screen titles read `echo // Screen`. Card, dialog and picker titles use Heading Case. A long title shrinks before it would be cut off.
+- Dialogs, menus and the time picker are flat outlined panels without a tinted fill or shadow. Delete confirmations use the error color.
+- A lone Close button reads “Close”. The access-token field keeps the app font.
+- Recording, saved files, settings and stored preferences are unchanged from 2.4.1.
+
 ## 2.4.1 // 2026-11-13
 
 - Remove the screenshots section from the README.

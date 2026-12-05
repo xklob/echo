@@ -47,7 +47,7 @@ public final class SettingsFragment extends Fragment {
                 ? R.string.theme_dark
                 : theme.equals("light") ? R.string.theme_light : R.string.theme_system),
         () -> PreferenceDialog.theme().show(getParentFragmentManager(), "theme"));
-    Ui.row(body, R.string.about, R.string.about_help, () -> open("about", R.string.about));
+    Ui.row(body, R.string.about, R.string.about_help, () -> open("about", R.string.about_title));
     return root;
   }
 

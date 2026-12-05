@@ -34,7 +34,7 @@ final class ClipSpeechPanel extends LinearLayout {
         Ui.button(
             this,
             R.string.transcribe,
-            true,
+            false,
             () -> {
               if (SpeechModels.installed(getContext())) model.request("transcript");
               else DetailActivity.open(getContext(), "tool_speech", R.string.speech_settings);

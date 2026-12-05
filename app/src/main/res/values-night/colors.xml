@@ -1,15 +1,15 @@
 <resources>
-    <color name="echo_primary">#00FF00</color>
-    <color name="echo_on_primary">#001A00</color>
-    <color name="echo_primary_container">#123512</color>
-    <color name="echo_on_primary_container">#B9F5B4</color>
-    <color name="echo_background">#000000</color>
-    <color name="echo_surface">#101010</color>
-    <color name="echo_surface_variant">#1B1B1B</color>
-    <color name="echo_on_surface">#EEEEEA</color>
-    <color name="echo_on_surface_variant">#A5A5A0</color>
-    <color name="echo_outline">#858580</color>
-    <color name="echo_outline_variant">#363634</color>
+    <color name="echo_surface">#171717</color>
+    <color name="echo_hover">#222220</color>
+    <color name="echo_text">#EEEEEA</color>
+    <color name="echo_muted">#A5A5A0</color>
+    <color name="echo_edge">#6C6C68</color>
+    <color name="echo_line">#363634</color>
+    <color name="echo_accent">#00FF00</color>
+    <color name="echo_on_accent">#171717</color>
+    <color name="echo_accent_soft">#172B15</color>
+    <color name="echo_accent_border">#3B6434</color>
+    <color name="echo_accent_inverse">#007500</color>
     <color name="echo_error">#FF6B6B</color>
-    <color name="echo_error_container">#2E1614</color>
+    <color name="echo_error_soft">#2E1614</color>
 </resources>

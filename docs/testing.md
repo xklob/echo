@@ -1,6 +1,18 @@
 # Validation
 
-Updated: 2026-11-13. The versioned sections below record validation at each release; earlier feature names and measurements describe those historical builds. Emulator results are not physical Pixel or battery certification.
+Updated: 2026-12-05. The versioned sections below record validation at each release; earlier feature names and measurements describe those historical builds. Emulator results are not physical Pixel or battery certification.
+
+## 2.4.2 Standard Design restyle
+
+The interface now follows klob Standard Design 2.0.0. The changes are limited to the `ui` package and app resources; recording, storage, speech, sync and server code are unchanged from 2.4.1. versionName is 2.4.2 and versionCode is 23.
+
+29 JVM tests pass, including a new check that Heading Case capitalizes every word of a title and leaves the app name lowercase. Debug and release lint and all APK builds pass.
+
+The Android 16 emulator run reports 36 tests: 35 functional checks pass and the opt-in resource soak is skipped. The run includes a new check that Escape and Back each turn the hidden background effect off, and that the next Back leaves the screen. That check failed against the first candidate, where Back was swallowed once and the effect stayed on; the handler was corrected before this build. The projection check now finds the secondary “Record device audio” button by its sentence-case label. The Android 17 and Android 11 suites were not repeated for this release.
+
+The signed minified APK is 229,417,017 bytes, SHA-256 `9a3ba7de4d085fe904b0e208eb9464d7a374639f5fa03b55e916e730cac692b9`. It keeps the production signing certificate and passes signature verification, the 16 KiB ZIP alignment check and all 12 ONNX JNI class-reference checks. Permissions, SDK levels and native libraries match 2.4.1.
+
+The signed APK was installed over the published 2.4.1 on the Android 16 emulator. A one-minute microphone clip saved in 2.4.1, the Dark theme and the High recording quality setting were all kept, and the clip played in 2.4.2. During development the Record, Library, Tools and Settings screens, their detail screens, dialogs, menus, the time picker and the snackbar were inspected in the light and dark themes. On the final signed build the main screens, the clip screen, About and the Appearance choice were checked again in both themes, and System followed a device theme change. No crash was logged. With a keyboard, Android uses the first arrow key after a touch to leave touch mode, so the key sequence for the hidden effect registers from the second attempt.
 
 ## 2.4.1 documentation release
 

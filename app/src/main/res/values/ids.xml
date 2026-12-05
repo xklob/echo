@@ -27,4 +27,5 @@
     <item name="auto_analyze_speech" type="id" />
     <item name="auto_transcribe" type="id" />
     <item name="live_waveform" type="id" />
+    <item name="button_primary" type="id" />
 </resources>

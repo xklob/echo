@@ -5,7 +5,6 @@ import android.os.Bundle;
 import android.widget.*;
 import androidx.annotation.NonNull;
 import androidx.fragment.app.*;
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.klob.echo.R;
 import com.klob.echo.storage.Io;
 import java.io.*;
@@ -45,10 +44,10 @@ public final class TextSheet extends DialogFragment {
     view.setTextIsSelectable(true);
     ScrollView scroll = new ScrollView(requireContext());
     scroll.addView(body);
-    return new MaterialAlertDialogBuilder(requireContext())
+    return Ui.dialog(requireContext())
         .setTitle(b.getString("title"))
         .setView(scroll)
-        .setPositiveButton(R.string.close, null)
+        .setNegativeButton(R.string.close, null)
         .create();
   }
 }

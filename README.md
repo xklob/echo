@@ -2,7 +2,7 @@
 
 Save audio from the past. This fork consolidates the recorder and useful additions from the echo fork network into one Android app.
 
-Android 11 or newer. Application ID: `com.klob.echo`, so it can coexist with original echo. Current release: [2.4.1](https://github.com/xklob/echo/releases/tag/v2.4.1), versionCode `22`.
+Android 11 or newer. Application ID: `com.klob.echo`, so it can coexist with original echo. Current release: [2.4.2](https://github.com/xklob/echo/releases/tag/v2.4.2), versionCode `23`.
 
 ## Roadmap
 
@@ -16,9 +16,9 @@ These are separate from unfinished source integration. See the [custom-feature b
 
 ## Use
 
-echo checks for another active microphone recording before you start or switch to the microphone. A warning offers **CANCEL** or **CONTINUE** without probing or taking over the input first. Android hides app identities and normally hides system-audio capture from this check, so screen sharing and device-audio capture always show a session-replacement warning before Android’s permission screen. These interactive checks cannot prevent another app taking priority later; runtime interruption handling remains active.
+echo checks for another active microphone recording before you start or switch to the microphone. A warning offers **Cancel** or **Continue** without probing or taking over the input first. Android hides app identities and normally hides system-audio capture from this check, so screen sharing and device-audio capture always show a session-replacement warning before Android’s permission screen. These interactive checks cannot prevent another app taking priority later; runtime interruption handling remains active.
 
-Open **Record**, tap **START RECORDING**, allow microphone access, then choose how far back to keep and tap **SAVE CLIP**. **STOP RECORDING** stays stopped. After a reboot or process recreation, open echo and tap **RESUME RECORDING**; Android does not permit unrestricted microphone startup from a boot receiver.
+Open **Record**, tap **Start recording**, allow microphone access, then choose how far back to keep and tap **Save clip**. **Stop recording** stays stopped. After a reboot or process recreation, open echo and tap **Resume recording**; Android does not permit unrestricted microphone startup from a boot receiver.
 
 Use **Library** to browse audio clips. Cards show duration, source and available context. Tap a clip for a detailed waveform, playback, speech analysis, transcription, GPS locations and related captures; its overflow menu has share, rename and delete. **Saved captures** in the Library menu or Tools opens the separate files. **Settings** holds recording preferences. Bottom navigation becomes a side rail in wider windows.
 
@@ -32,9 +32,9 @@ Settings control history budgets, quality, format, automatic saves and listening
 
 Saved files stay in private app storage. Share recordings before uninstalling. An optional folder picker creates verified additional copies; library rename/delete affects local files. Folder copies remain independent and do not follow automatic local retention. Revoked grants and provider errors are reported while the local recording is kept. No all-files permission is requested.
 
-The Record screen shows the amplitude history of the audio that **SAVE CLIP** would keep. It expands as history fills, then rolls with the selected duration, fitting the available screen width. Only available audio is shown.
+The Record screen shows the amplitude history of the audio that **Save clip** would keep. It expands as history fills, then rolls with the selected duration, fitting the available screen width. Only available audio is shown.
 
-**Rolling history is temporary:** the oldest audio is replaced as the RAM/storage budget fills. **SAVE CLIP** copies the selected recent audio into Library. It does not start a recording of that length. Unsaved history is cleared by a new recording session or process restart.
+**Rolling history is temporary:** the oldest audio is replaced as the RAM/storage budget fills. **Save clip** copies the selected recent audio into Library. It does not start a recording of that length. Unsaved history is cleared by a new recording session or process restart.
 
 **Keep this session in clips** saves new audio from the moment you enable it, using the interval in **Settings → Saving clips**. Turning it off or stopping recording saves the final short clip. **Save clips automatically in every session** is the persistent alternative. Retention applies separately to those two groups; manual clips stay until deleted. Choose an interval shorter than available history, or enable early saving as history fills. Only one audio export runs at once.
 
@@ -47,7 +47,7 @@ Microphone interruptions freeze usable history. Recovery starts a new history an
 Tools are off until enabled. Location and spoken-camera choices persist across recording sessions. Stopping recording pauses them without clearing their choices. Camera, location and screen capture request their permissions or native Android consent separately. Capture state remains visible in the foreground notification.
 
 - **Spoken camera commands:** enable in **Tools → Spoken camera commands**. Say **echo back echo** for the back camera or **echo front echo** for the front camera. Both default to **30 seconds of video with sound**. Edit each phrase and choose 5–600 seconds. Buttons can record either camera manually. Full phrases trigger after recognition completes; commands during a camera recording/save are ignored. Requires microphone recording, camera permission and the optional English model. No second microphone is opened. Missing-camera controls are disabled; a front-camera-only device never substitutes its front camera for a back-camera command. Camera failures leave audio recording running.
-- **Speech and transcripts:** each audio clip has a waveform you can scrub and zoom. **ANALYZE SPEECH** marks speech regions in green using the bundled, offline Silero detector. **TRANSCRIBE** produces English text with tappable word timestamps and a shareable text file, and also marks speech. Install the ~40 MB Vosk English model under **Settings → Speech and transcripts**. The same model serves camera commands. Processing stays on the device, uses additional memory/battery, and can make mistakes; silence or an empty transcript is not proof that nobody spoke.
+- **Speech and transcripts:** each audio clip has a waveform you can scrub and zoom. **Analyze speech** marks speech regions in green using the bundled, offline Silero detector. **Transcribe** produces English text with tappable word timestamps and a shareable text file, and also marks speech. Install the ~40 MB Vosk English model under **Settings → Speech and transcripts**. The same model serves camera commands. Processing stays on the device, uses additional memory/battery, and can make mistakes; silence or an empty transcript is not proof that nobody spoke.
 - Separate **automatic speech detection** and **automatic transcription** switches apply to newly saved audio clips and default off. Existing clips use the manual controls. Work is queued with visible, cancelable progress. Renaming and deleting clips includes their analysis and transcript files. Automatic audio-folder exports happen before analysis; later analysis is retained locally and included in configured server backups, and transcripts can be shared separately.
 - GPS writes timestamped GPX traces. Audio sample times and GPS fixes share wall-clock associations, not sample-perfect synchronization.
 

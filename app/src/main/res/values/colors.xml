@@ -1,15 +1,17 @@
 <resources>
-    <color name="echo_primary">#007500</color>
-    <color name="echo_on_primary">#FFFFFF</color>
-    <color name="echo_primary_container">#D4F6CD</color>
-    <color name="echo_on_primary_container">#002200</color>
-    <color name="echo_background">#FAFAF8</color>
-    <color name="echo_surface">#FFFFFF</color>
-    <color name="echo_surface_variant">#F0F0EB</color>
-    <color name="echo_on_surface">#202020</color>
-    <color name="echo_on_surface_variant">#62625E</color>
-    <color name="echo_outline">#74746E</color>
-    <color name="echo_outline_variant">#DEDED7</color>
+    <color name="echo_surface">#FAFAF8</color>
+    <color name="echo_hover">#F0F0EB</color>
+    <color name="echo_text">#202020</color>
+    <color name="echo_muted">#686862</color>
+    <color name="echo_edge">#8A8A84</color>
+    <color name="echo_line">#DEDED7</color>
+    <color name="echo_accent">#007500</color>
+    <color name="echo_on_accent">#FAFAF8</color>
+    <color name="echo_accent_soft">#ECF8E8</color>
+    <color name="echo_accent_border">#8BBF82</color>
+    <color name="echo_accent_inverse">#00FF00</color>
     <color name="echo_error">#B42318</color>
-    <color name="echo_error_container">#FBECEB</color>
+    <color name="echo_error_soft">#FBECEB</color>
+    <color name="brand_green">#00FF00</color>
+    <color name="on_brand_green">#171717</color>
 </resources>

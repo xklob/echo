@@ -157,7 +157,7 @@ public class ProjectionDeviceTest {
           tools.onActivity(a -> service[0].tools.stopScreen());
           tools.onActivity(
               a -> a.startActivity(DetailActivity.intent(a, "tool_source", R.string.audio_source)));
-          device.wait(Until.findObject(By.text("RECORD DEVICE AUDIO")), 5000).click();
+          device.wait(Until.findObject(By.text("Record device audio")), 5000).click();
           device.wait(Until.findObject(By.text("SWITCH SOURCE")), 5000).click();
           approve(device, true);
           await(
