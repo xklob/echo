@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.4.3 // 2026-12-06
+
+- Rows in Settings and Tools that open a page now use Heading Case, like the title of the page they open: Rolling History And Quality, Saving Clips, Speech And Transcripts, Recording Rules, Export Folder, External Controls, Spoken Camera Commands, Audio Source, Saved Captures and Server Backup. The licenses row in About reads Open-Source Licenses.
+- Recording, saved files, settings and stored preferences are unchanged from 2.4.2.
+
 ## 2.4.2 // 2026-12-05
 
 - Follow klob Standard Design 2.0.0 throughout the app: neutral surfaces behind the system bars, square cards, buttons, chips, fields, dialogs, menus and snackbars, and the shared color roles in both themes.

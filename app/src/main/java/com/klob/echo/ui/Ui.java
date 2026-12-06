@@ -424,6 +424,18 @@ final class Ui {
     return row(p, title, p.getContext().getString(detail), action);
   }
 
+  /**
+   * A row that opens a page or dialog titled with the row's own name. The standard treats such a
+   * navigation entry as a heading, so it is shown in Heading Case like the title it leads to.
+   */
+  static View pageRow(LinearLayout p, int title, CharSequence detail, Runnable action) {
+    return row(p, headingCase(p.getContext(), title), detail, action);
+  }
+
+  static View pageRow(LinearLayout p, int title, int detail, Runnable action) {
+    return pageRow(p, title, p.getContext().getString(detail), action);
+  }
+
   static MaterialSwitch toggle(
       LinearLayout p,
       int title,

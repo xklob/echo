@@ -2,6 +2,18 @@
 
 Updated: 2026-12-05. The versioned sections below record validation at each release; earlier feature names and measurements describe those historical builds. Emulator results are not physical Pixel or battery certification.
 
+## 2.4.3 row titles
+
+Rows in Settings, Tools and About that open a page now show their name in Heading Case, like the title of the page they open. The change is a `Ui.pageRow` helper and its call sites, in five files of the `ui` package. Recording, storage, speech, sync and server code are unchanged from 2.4.2. versionName is 2.4.3 and versionCode is 24.
+
+29 JVM tests pass. Debug and release lint report no errors, and all APK builds pass.
+
+The Android 16 emulator run reports 36 tests: 35 functional checks pass and the opt-in resource soak is skipped. The Android 17 and Android 11 suites were not repeated for this release.
+
+The signed minified APK is 229,417,017 bytes, the same length as 2.4.2 with different contents, SHA-256 `42601db3222425b57eaa3bbe91d7641c94770da791948139003a8eed53d41553`. It keeps the production signing certificate and passes signature verification, the 16 KiB ZIP alignment check and all 12 ONNX JNI class-reference checks. Permissions, SDK levels and native libraries match 2.4.2.
+
+The signed APK was installed over the published 2.4.2 on the Android 16 emulator. A one-minute microphone clip saved in 2.4.2, the Dark theme and the High recording quality setting were all kept, and the clip played in 2.4.3. Each of the ten Settings and Tools rows was opened, and the title of its page matched the row. The licenses row in About opened Open-Source Licenses. Settings, Tools and About were inspected in the light and dark themes. The row on the clip screen that opens the speech settings was checked the same way on the debug build of this code. No crash was logged.
+
 ## 2.4.2 Standard Design restyle
 
 The interface now follows klob Standard Design 2.0.0. The changes are limited to the `ui` package and app resources; recording, storage, speech, sync and server code are unchanged from 2.4.1. versionName is 2.4.2 and versionCode is 23.

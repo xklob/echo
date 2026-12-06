@@ -41,7 +41,7 @@ final class ClipSpeechPanel extends LinearLayout {
             });
     transcribe.setId(R.id.transcribe_clip);
     cancel = Ui.button(this, R.string.cancel_analysis, false, model::cancel);
-    Ui.row(
+    Ui.pageRow(
         this,
         R.string.speech_settings,
         R.string.speech_settings_help,

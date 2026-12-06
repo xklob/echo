@@ -12,28 +12,28 @@ public final class SettingsFragment extends Fragment {
   public View onCreateView(LayoutInflater i, ViewGroup c, Bundle s) {
     LinearLayout body = Ui.column(requireContext());
     View root = Ui.scroll(requireContext(), body);
-    Ui.row(
+    Ui.pageRow(
         body,
         R.string.history_quality,
         R.string.history_quality_help,
         () -> open("history", R.string.history_quality));
-    Ui.row(
+    Ui.pageRow(
         body,
         R.string.auto_saves,
         R.string.auto_saves_help,
         () -> open("automatic", R.string.auto_saves));
-    Ui.row(
+    Ui.pageRow(
         body,
         R.string.speech_settings,
         R.string.speech_settings_help,
         () -> open("tool_speech", R.string.speech_settings));
-    Ui.row(
+    Ui.pageRow(
         body,
         R.string.recording_rules,
         R.string.recording_rules_help,
         () -> open("rules", R.string.recording_rules));
-    Ui.row(body, R.string.storage, R.string.storage_help, () -> open("storage", R.string.storage));
-    Ui.row(
+    Ui.pageRow(body, R.string.storage, R.string.storage_help, () -> open("storage", R.string.storage));
+    Ui.pageRow(
         body,
         R.string.automation,
         R.string.automation_help,
@@ -47,7 +47,7 @@ public final class SettingsFragment extends Fragment {
                 ? R.string.theme_dark
                 : theme.equals("light") ? R.string.theme_light : R.string.theme_system),
         () -> PreferenceDialog.theme().show(getParentFragmentManager(), "theme"));
-    Ui.row(body, R.string.about, R.string.about_help, () -> open("about", R.string.about_title));
+    Ui.pageRow(body, R.string.about, R.string.about_help, () -> open("about", R.string.about_title));
     return root;
   }
 

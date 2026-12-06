@@ -2,7 +2,7 @@
 
 Save audio from the past. This fork consolidates the recorder and useful additions from the echo fork network into one Android app.
 
-Android 11 or newer. Application ID: `com.klob.echo`, so it can coexist with original echo. Current release: [2.4.2](https://github.com/xklob/echo/releases/tag/v2.4.2), versionCode `23`.
+Android 11 or newer. Application ID: `com.klob.echo`, so it can coexist with original echo. Current release: [2.4.3](https://github.com/xklob/echo/releases/tag/v2.4.3), versionCode `24`.
 
 ## Roadmap
 

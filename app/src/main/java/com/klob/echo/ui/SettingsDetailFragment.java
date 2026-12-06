@@ -209,7 +209,7 @@ public final class SettingsDetailFragment extends ServiceFragment {
                 16,
                 true));
         Ui.text(body, R.string.about_text, 16, true);
-        Ui.row(body, R.string.licenses, "GPL-3.0 // echo and contributors", this::licenses);
+        Ui.pageRow(body, R.string.licenses, "GPL-3.0 // echo and contributors", this::licenses);
         Ui.row(
             body,
             R.string.diagnostics,
